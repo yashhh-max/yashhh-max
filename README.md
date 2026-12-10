@@ -85,7 +85,30 @@ Smart ticket booking with AI-assisted search and seat flow, backed by Supabase.
 
 <br>
 
-### `05` &nbsp;2026 Roadmap
+### `05` &nbsp;Meet Byte, my shared dev-cat
+
+<sub>Byte lives in this README and belongs to everyone who visits. Click a button, press <b>Create</b> on the issue that opens, and Byte updates in about 30 seconds. Neglect it and it gets hungry, bored, or buggy.</sub>
+
+<!-- PET:START -->
+<pre>
+  /\_/\     Byte the dev-cat · lvl 1 · 0d old
+ ( ^.^ )    food  ████████░░  80%
+ / >♥ <\    joy   ████████░░  80%
+            code  ████████░░  80%
+</pre>
+
+<p><b>Byte is thriving. Peak developer energy.</b></p>
+
+<p><a href="https://github.com/yashhh-max/yashhh-max/issues/new?title=pet%7Cfeed&body=Just+press+%22Create%22.+Byte+updates+in+about+30+seconds."><kbd>🍕 feed</kbd></a> &nbsp; <a href="https://github.com/yashhh-max/yashhh-max/issues/new?title=pet%7Cplay&body=Just+press+%22Create%22.+Byte+updates+in+about+30+seconds."><kbd>🧶 play</kbd></a> &nbsp; <a href="https://github.com/yashhh-max/yashhh-max/issues/new?title=pet%7Cdebug&body=Just+press+%22Create%22.+Byte+updates+in+about+30+seconds."><kbd>🔧 debug</kbd></a></p>
+
+<p><sub>🏆 Top caretakers: nobody yet. Be the first!</sub></p>
+
+<p><sub>quiet so far…</sub></p>
+<!-- PET:END -->
+
+<br>
+
+### `06` &nbsp;2026 Roadmap
 
 | Track | Target |
 | :-- | :-- |

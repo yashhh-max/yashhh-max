@@ -1,0 +1,62 @@
+name: Byte the dev-cat
+
+on:
+  issues:
+    types: [opened]
+  schedule:
+    - cron: "17 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: byte-pet
+  cancel-in-progress: false
+
+jobs:
+  pet:
+    if: github.event_name != 'issues' || startsWith(github.event.issue.title, 'pet|')
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Update Byte
+        env:
+          EVENT: ${{ github.event_name }}
+          TITLE: ${{ github.event.issue.title }}
+          LOGIN: ${{ github.event.issue.user.login }}
+        run: |
+          if [ "$EVENT" = "issues" ]; then
+            ACTION="${TITLE#pet|}"
+            case "$ACTION" in feed|play|debug) ;; *) echo "Unknown move. Use the buttons on the profile!" > reply.md; exit 0 ;; esac
+            python .github/pet/pet.py act "$ACTION" "$LOGIN" > reply.md || echo "Invalid move." > reply.md
+          else
+            python .github/pet/pet.py tick
+          fi
+
+      - name: Commit
+        run: |
+          git config user.name "byte-the-cat[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md .github/pet/state.json
+          git diff --cached --quiet && exit 0
+          git commit -m "🐱 Byte update"
+          for i in 1 2 3; do git pull --rebase -q && git push -q && exit 0; sleep 3; done
+          exit 1
+
+      - name: Reply and close issue
+        if: github.event_name == 'issues'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          NUMBER: ${{ github.event.issue.number }}
+        run: |
+          [ -s reply.md ] || echo "Thanks for visiting Byte!" > reply.md
+          gh issue comment "$NUMBER" --repo "$GITHUB_REPOSITORY" --body-file reply.md
+          gh issue close "$NUMBER" --repo "$GITHUB_REPOSITORY"
