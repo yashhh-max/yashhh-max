@@ -92,12 +92,12 @@ Smart ticket booking with AI-assisted search and seat flow, backed by Supabase.
 <!-- PET:START -->
 <pre>
   /\_/\     Byte the dev-cat · lvl 1 · 0d old
- ( ^.^ )    food  ██████████ 100%
- / >♥ <\    joy   ████████░░  80%
-            code  ████████░░  80%
+ ( o.o )    food  █████░░░░░  48%
+ / >  <\    joy   ████░░░░░░  36%
+            code  █████░░░░░  54%
 </pre>
 
-<p><b>Byte is thriving. Peak developer energy.</b></p>
+<p><b>Byte is doing fine. Could use some attention.</b></p>
 
 <p><a href="https://github.com/yashhh-max/yashhh-max/issues/new?title=pet%7Cfeed&body=Just+press+%22Create%22.+Byte+updates+in+about+30+seconds."><kbd>🍕 feed</kbd></a> &nbsp; <a href="https://github.com/yashhh-max/yashhh-max/issues/new?title=pet%7Cplay&body=Just+press+%22Create%22.+Byte+updates+in+about+30+seconds."><kbd>🧶 play</kbd></a> &nbsp; <a href="https://github.com/yashhh-max/yashhh-max/issues/new?title=pet%7Cdebug&body=Just+press+%22Create%22.+Byte+updates+in+about+30+seconds."><kbd>🔧 debug</kbd></a></p>
 
