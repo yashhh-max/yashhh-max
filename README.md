@@ -1,128 +1,100 @@
-<div align="center">
+<a href="https://yashwanth-chunchula-portfolio.vercel.app">
+  <img src="./assets/header.svg" alt="Yashwanth — AI Engineer, Data Engineer, Full Stack Developer" width="100%" />
+</a>
 
-# Hi 👋 I'm Yashwanth
+<p align="center">
+  <a href="https://yashwanth-chunchula-portfolio.vercel.app"><img src="https://img.shields.io/badge/Portfolio-0a0d12?style=flat-square&logo=vercel&logoColor=a3e635&labelColor=0a0d12" alt="Portfolio" /></a>
+  <a href="https://www.linkedin.com/in/yashwanth-chunchula02/"><img src="https://img.shields.io/badge/LinkedIn-0a0d12?style=flat-square&logo=linkedin&logoColor=a3e635&labelColor=0a0d12" alt="LinkedIn" /></a>
+  <a href="mailto:yashwanthchunchula123@gmail.com"><img src="https://img.shields.io/badge/Email-0a0d12?style=flat-square&logo=gmail&logoColor=a3e635&labelColor=0a0d12" alt="Email" /></a>
+  <a href="https://leetcode.com/u/Q7Ul55gB8e/"><img src="https://img.shields.io/badge/LeetCode-0a0d12?style=flat-square&logo=leetcode&logoColor=a3e635&labelColor=0a0d12" alt="LeetCode" /></a>
+  <a href="https://www.hackerrank.com/profile/yashwanthchunch1"><img src="https://img.shields.io/badge/HackerRank-0a0d12?style=flat-square&logo=hackerrank&logoColor=a3e635&labelColor=0a0d12" alt="HackerRank" /></a>
+</p>
 
-### AI Engineer • Data Engineer • Full Stack Developer
+<br>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=20&duration=3500&pause=1000&color=FFFFFF&center=true&vCenter=true&width=650&lines=Building+AI+Solutions;Learning+Every+Day;Open+Source+Enthusiast;Always+Improving" alt="Typing SVG" />
+### `01` &nbsp;About
 
-</div>
+I'm a B.Tech CSE (Data Science) student in Hyderabad. I build across the whole stack: data pipelines that feed models, AI agents that reason over the data, and products that put the result in front of real users.
 
----
-
-## 👨‍💻 About Me
-
-```yaml
-Name: Yashwanth
-Education: B.Tech CSE (Data Science)
-Location: Hyderabad, India
-
-Current Focus:
-  - Artificial Intelligence
-  - Data Engineering
-  - Full Stack Development
-
-Currently Learning:
-  - Advanced AI Agents
-  - Cloud Technologies
-  - System Design
+```ts
+const yashwanth = {
+  focus:    ["AI agents", "data engineering", "full-stack products"],
+  learning: ["multi-agent systems", "AWS", "system design"],
+  motto:    "Build things that people actually use.",
+};
 ```
 
-## ⚙️ Tech Stack
+<br>
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=python,java,c,cpp,django,fastapi,react,nextjs,nodejs,tailwind,postgres,mysql,docker,firebase,git,github,linux,vscode&perline=9" alt="Tech stack" />
-</p>
-
----
-
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats-lime-mu-20.vercel.app/api?username=yashhh-max&show_icons=true&theme=github_dark&hide_border=true" alt="GitHub stats" />
-<img height="170" src="https://github-readme-stats-lime-mu-20.vercel.app/api/top-langs/?username=yashhh-max&layout=compact&theme=github_dark&hide_border=true" alt="Top languages" />
-
-<br><br>
-
-<img src="https://streak-stats.demolab.com?user=yashhh-max&theme=github-dark-blue&hide_border=true" alt="GitHub streak" />
-
-</div>
-
-## 📈 Contribution Graph
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/2ea043/yashhh-max" alt="Contribution chart" width="100%" />
-</p>
-
-## 🐍 Contribution Snake
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yashhh-max/yashhh-max/output/github-contribution-grid-snake-dark.svg" />
-    <img src="https://raw.githubusercontent.com/yashhh-max/yashhh-max/output/github-contribution-grid-snake.svg" alt="Snake animation" />
-  </picture>
-</p>
-
-## 🚀 Featured Projects
+### `02` &nbsp;Selected Work
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-### 🤖 ValMentor AI
+**ValMentor AI** &nbsp;`AI · Career`
 
-AI-powered Career & Interview Mentor
+An AI mentor for careers and interviews. Agents run mock interviews and give structured feedback.
 
-**Tech Stack:** Django · Python · PostgreSQL · AI Agents
+<sub>Django · Python · PostgreSQL · AI Agents</sub>
 
-<a href="https://github.com/reacthyderabad/build-beyond-limits-2.0">
-<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github" alt="View ValMentor AI" />
-</a>
+[**View repo →**](https://github.com/reacthyderabad/build-beyond-limits-2.0)
 
 </td>
 <td width="50%" valign="top">
 
-### 🎫 AI Ticket Booking
+**AI Ticket Booking** &nbsp;`Next.js · SaaS`
 
-Smart ticket booking system
+Smart ticket booking with AI-assisted search and seat flow, backed by Supabase.
 
-**Tech Stack:** Next.js · Supabase · TailwindCSS
+<sub>Next.js · Supabase · TailwindCSS</sub>
 
-<a href="https://github.com/yashhh-max/ai-driven-ticket-booking">
-<img src="https://img.shields.io/badge/View_Project-181717?style=for-the-badge&logo=github" alt="View AI Ticket Booking" />
-</a>
+[**View repo →**](https://github.com/yashhh-max/ai-driven-ticket-booking)
 
 </td>
 </tr>
 </table>
 
----
+<br>
 
-## 💻 Coding Profiles
+### `03` &nbsp;Toolkit
 
-<p align="center">
-  <a href="https://leetcode.com/u/Q7Ul55gB8e/"><img src="https://img.shields.io/badge/LeetCode-FFA116?style=for-the-badge&logo=leetcode&logoColor=white" alt="LeetCode" /></a>
-  <a href="https://www.hackerrank.com/profile/yashwanthchunch1"><img src="https://img.shields.io/badge/HackerRank-2EC866?style=for-the-badge&logo=hackerrank&logoColor=white" alt="HackerRank" /></a>
-  <a href="https://github.com/yashhh-max"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github" alt="GitHub" /></a>
+<p>
+  <img src="https://skillicons.dev/icons?i=python,java,cpp,django,fastapi,react,nextjs,nodejs,tailwind,postgres,mysql,docker,firebase,git,linux&theme=dark&perline=15" alt="Python, Java, C++, Django, FastAPI, React, Next.js, Node.js, Tailwind, PostgreSQL, MySQL, Docker, Firebase, Git, Linux" />
 </p>
 
-## 🎯 2026 Goals
+<br>
 
-- [ ] Master AI Agents
-- [ ] Learn AWS
-- [ ] Build 15 AI Projects
-- [ ] Solve 500+ DSA Problems
-- [ ] Contribute to Open Source
-
-## 💬 Favorite Quote
-
-> *"Build things that people actually use."*
-
-## 🌐 Connect With Me
+### `04` &nbsp;Activity
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/yashwanth-chunchula02/"><img src="https://skillicons.dev/icons?i=linkedin" alt="LinkedIn" /></a>
-  <a href="https://yashwanth-chunchula-portfolio.vercel.app"><img src="https://skillicons.dev/icons?i=vercel" alt="Portfolio" /></a>
-  <a href="mailto:yashwanthchunchula123@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" alt="Email" /></a>
+  <img height="165" src="https://github-readme-stats-lime-mu-20.vercel.app/api?username=yashhh-max&show_icons=true&hide_border=true&hide_title=true&bg_color=0a0d12&text_color=9aa4b1&icon_color=a3e635&title_color=f0f3f6&ring_color=a3e635&border_radius=14" alt="GitHub stats" />
+  <img height="165" src="https://github-readme-stats-lime-mu-20.vercel.app/api/top-langs/?username=yashhh-max&layout=compact&hide_border=true&bg_color=0a0d12&text_color=9aa4b1&title_color=f0f3f6&border_radius=14" alt="Top languages" />
 </p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=yashhh-max&hide_border=true&border_radius=14&background=0a0d12&ring=a3e635&fire=a3e635&currStreakNum=f0f3f6&sideNums=f0f3f6&currStreakLabel=a3e635&sideLabels=9aa4b1&dates=5b6572&stroke=232b38" alt="GitHub streak" />
+</p>
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/yashhh-max/yashhh-max/output/github-contribution-grid-snake-dark.svg" />
+    <img src="https://raw.githubusercontent.com/yashhh-max/yashhh-max/output/github-contribution-grid-snake.svg" alt="Contribution snake" width="100%" />
+  </picture>
+</p>
+
+<br>
+
+### `05` &nbsp;2026 Roadmap
+
+| Track | Target |
+| :-- | :-- |
+| AI Agents | Ship production multi-agent systems |
+| Cloud | AWS certified, deploy everything on it |
+| Projects | 15 AI projects, shipped and used |
+| DSA | 500+ problems solved |
+| Open Source | Regular merged contributions |
+
+<br>
+
+<p align="center"><sub><code>$ echo "thanks for stopping by"</code></sub></p>
