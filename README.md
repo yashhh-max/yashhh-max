@@ -92,9 +92,9 @@ Smart ticket booking with AI-assisted search and seat flow, backed by Supabase.
 <!-- PET:START -->
 <pre>
   /\_/\     Byte the dev-cat · lvl 1 · 1d old
- ( -_- )    food  ████░░░░░░  42%
- / > z<\    joy   █░░░░░░░░░  11%
-            code  ████░░░░░░  38%
+ ( -_- )    food  ██░░░░░░░░  24%
+ / > z<\    joy   ░░░░░░░░░░   0%
+            code  ███░░░░░░░  29%
 </pre>
 
 <p><b>Byte is bored. Someone throw a laser pointer.</b></p>
