@@ -1,19 +1,20 @@
 {
   "born": "2026-12-10T00:00:00+00:00",
-  "last_tick": "2026-12-13T21:29:04.823758+00:00",
-  "food": 0.0,
+  "last_tick": "2026-12-14T07:08:02.969574+00:00",
+  "food": 25.0,
   "joy": 0.0,
   "code": 0.0,
-  "xp": 2,
-  "naps": 0,
+  "xp": 3,
+  "naps": 1,
   "players": {
-    "yashhh-max": 2
+    "yashhh-max": 3
   },
   "last_seen": {
-    "yashhh-max": "2026-12-11T08:53:31.423578+00:00"
+    "yashhh-max": "2026-12-14T07:08:02.969574+00:00"
   },
   "log": [
     "@yashhh-max fed Byte · Dec 10, 05:10 UTC",
-    "@yashhh-max fed Byte · Dec 11, 08:53 UTC"
+    "@yashhh-max fed Byte · Dec 11, 08:53 UTC",
+    "@yashhh-max fed Byte · Dec 14, 07:08 UTC"
   ]
 }
