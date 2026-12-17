@@ -92,7 +92,7 @@ Smart ticket booking with AI-assisted search and seat flow, backed by Supabase.
 <!-- PET:START -->
 <pre>
   /\_/\     Byte the dev-cat · lvl 1 · 7d old
- ( -_- )    food  ██░░░░░░░░  25%
+ ( -_- )    food  █░░░░░░░░░   8%
  / > z<\    joy   ░░░░░░░░░░   0%
             code  ░░░░░░░░░░   0%
 </pre>
